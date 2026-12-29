@@ -61,7 +61,7 @@ Follow these exact execution procedures inside your Ubuntu development terminal 
 
 ### 1. Boot up the Backend Core Engine
 ```bash
-cd ~/codveda-projects/SimpleSavingsApp/backend
+cd SimpleSavingsApp/backend
 npm start
 ```
 *The terminal will initialize and print confirmation hooks showing that the system is listening for traffic on Port `4000`.*
@@ -69,7 +69,7 @@ npm start
 ### 2. Launch the Static Frontend View Server
 Open a secondary terminal workspace tab, navigate into the client workspace, and execute the static delivery server:
 ```bash
-cd ~/codveda-projects/SimpleSavingsApp/frontend
+cd SimpleSavingsApp/frontend
 npx serve .
 ```
 
